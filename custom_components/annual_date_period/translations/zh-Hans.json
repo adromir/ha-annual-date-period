@@ -1,0 +1,49 @@
+{
+  "title": "年度日期期间助手",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "年度日期期间"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "年度日期期间助手",
+        "description": "配置每年重复的日期范围（例如，供暖季从 10 月 15 日到 4 月 15 日）。",
+        "data": {
+          "name": "名称",
+          "start_month": "开始月份",
+          "start_day": "开始日",
+          "end_month": "月底",
+          "end_day": "结束日",
+          "icon": "图标"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "所选的开始日期在开始月份中不存在。",
+      "invalid_end_date": "所选的结束日在结束月份中不存在。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "配置年度日期期间",
+        "description": "调整重复开始和结束日期或图标。",
+        "data": {
+          "start_month": "开始月份",
+          "start_day": "开始日",
+          "end_month": "月底",
+          "end_day": "结束日",
+          "icon": "图标"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "所选的开始日期在开始月份中不存在。",
+      "invalid_end_date": "所选的结束日在结束月份中不存在。"
+    }
+  }
+}

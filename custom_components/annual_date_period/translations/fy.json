@@ -1,0 +1,49 @@
+{
+  "title": "Jierlikse Datum Periode Helper",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Jierlikse Datum Periode"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jierlikse Datum Periode Helper",
+        "description": "Konfigurearje in jierliks ​​weromkommend datumberik (bgl. ferwaarming seizoen fan 15 oktober oant 15 april).",
+        "data": {
+          "name": "Namme",
+          "start_month": "Begjin Moanne",
+          "start_day": "Startdei",
+          "end_month": "Ein Moanne",
+          "end_day": "Eindei",
+          "icon": "Ikoan"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De selektearre startdei bestiet net yn de startmoanne.",
+      "invalid_end_date": "De selektearre eindei bestiet net yn 'e ein moanne."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Jierlikse datumperioade ynstelle",
+        "description": "Pas de weromkommende start- en eindatums as ikoan oan.",
+        "data": {
+          "start_month": "Begjin Moanne",
+          "start_day": "Startdei",
+          "end_month": "Ein Moanne",
+          "end_day": "Eindei",
+          "icon": "Ikoan"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De selektearre startdei bestiet net yn de startmoanne.",
+      "invalid_end_date": "De selektearre eindei bestiet net yn 'e ein moanne."
+    }
+  }
+}

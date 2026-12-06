@@ -1,0 +1,49 @@
+{
+  "title": "Pomoćnik za godišnje razdoblje",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Godišnje datumsko razdoblje"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pomoćnik za godišnje razdoblje",
+        "description": "Konfigurirajte datumski raspon koji se ponavlja godišnje (npr. sezona grijanja od 15. listopada do 15. travnja).",
+        "data": {
+          "name": "Ime",
+          "start_month": "Početni mjesec",
+          "start_day": "Dan početka",
+          "end_month": "Kraj mjeseca",
+          "end_day": "Dan završetka",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Odabrani početni dan ne postoji u početnom mjesecu.",
+      "invalid_end_date": "Odabrani završni dan ne postoji u zadnjem mjesecu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurirajte godišnje razdoblje",
+        "description": "Prilagodite početni i završni datum ili ikonu koji se ponavljaju.",
+        "data": {
+          "start_month": "Početni mjesec",
+          "start_day": "Dan početka",
+          "end_month": "Kraj mjeseca",
+          "end_day": "Dan završetka",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Odabrani početni dan ne postoji u početnom mjesecu.",
+      "invalid_end_date": "Odabrani završni dan ne postoji u zadnjem mjesecu."
+    }
+  }
+}

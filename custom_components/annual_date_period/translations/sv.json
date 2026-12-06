@@ -1,0 +1,49 @@
+{
+  "title": "Annual Date Period Helper",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Årlig datumperiod"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Annual Date Period Helper",
+        "description": "Konfigurera ett årligt återkommande datumintervall (t.ex. uppvärmningssäsong från 15 oktober till 15 april).",
+        "data": {
+          "name": "Namn",
+          "start_month": "Startmånad",
+          "start_day": "Startdag",
+          "end_month": "Slutmånad",
+          "end_day": "Slutdagen",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Den valda startdagen finns inte i startmånaden.",
+      "invalid_end_date": "Den valda slutdagen finns inte i slutmånaden."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurera årlig datumperiod",
+        "description": "Justera de återkommande start- och slutdatumen eller ikonen.",
+        "data": {
+          "start_month": "Startmånad",
+          "start_day": "Startdag",
+          "end_month": "Slutmånad",
+          "end_day": "Slutdagen",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Den valda startdagen finns inte i startmånaden.",
+      "invalid_end_date": "Den valda slutdagen finns inte i slutmånaden."
+    }
+  }
+}

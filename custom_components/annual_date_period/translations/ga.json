@@ -1,0 +1,49 @@
+{
+  "title": "Cúntóir Tréimhse Dáta Bliantúil",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Tréimhse Dáta Bhliantúil"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cúntóir Tréimhse Dáta Bliantúil",
+        "description": "Cumraigh raon dáta athfhillteach bliantúil (m.sh. séasúr teasa ó 15 Deireadh Fómhair go 15 Aibreán).",
+        "data": {
+          "name": "Ainm",
+          "start_month": "Tosaigh Mí",
+          "start_day": "Lá Tosaigh",
+          "end_month": "Deireadh na Míosa",
+          "end_day": "Lá Deiridh",
+          "icon": "Deilbhín"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Níl an lá tosaithe roghnaithe ann sa mhí tosaithe.",
+      "invalid_end_date": "Níl an lá deiridh roghnaithe ann sa mhí deiridh."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Cumraigh Tréimhse Dáta Bliantúil",
+        "description": "Coigeartaigh na dátaí tosaithe agus deiridh athfhillteacha nó an deilbhín.",
+        "data": {
+          "start_month": "Tosaigh Mí",
+          "start_day": "Lá Tosaigh",
+          "end_month": "Deireadh na Míosa",
+          "end_day": "Lá Deiridh",
+          "icon": "Deilbhín"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Níl an lá tosaithe roghnaithe ann sa mhí tosaithe.",
+      "invalid_end_date": "Níl an lá deiridh roghnaithe ann sa mhí deiridh."
+    }
+  }
+}

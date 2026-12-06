@@ -1,0 +1,49 @@
+{
+  "title": "Urteko Data Aldia Laguntzailea",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Urteko Data Epea"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Urteko Data Aldia Laguntzailea",
+        "description": "Konfiguratu urtero errepikatzen den data-tartea (adibidez, urriaren 15etik apirilaren 15era arte berotzeko denboraldia).",
+        "data": {
+          "name": "Izena",
+          "start_month": "Hasierako hilabetea",
+          "start_day": "Hasiera Eguna",
+          "end_month": "Amaiera Hilabetea",
+          "end_day": "Amaiera Eguna",
+          "icon": "Ikonoa"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Hautatutako hasiera-eguna ez dago hasierako hilabetean.",
+      "invalid_end_date": "Hautatutako amaiera-eguna ez dago amaierako hilabetean."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfiguratu Urteko Data Epea",
+        "description": "Doitu hasierako eta amaiera datak edo ikonoa.",
+        "data": {
+          "start_month": "Hasierako hilabetea",
+          "start_day": "Hasiera Eguna",
+          "end_month": "Amaiera Hilabetea",
+          "end_day": "Amaiera Eguna",
+          "icon": "Ikonoa"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Hautatutako hasiera-eguna ez dago hasierako hilabetean.",
+      "invalid_end_date": "Hautatutako amaiera-eguna ez dago amaierako hilabetean."
+    }
+  }
+}

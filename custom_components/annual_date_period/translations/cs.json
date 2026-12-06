@@ -1,0 +1,49 @@
+{
+  "title": "Pomocník ročního období",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Roční datum období"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pomocník ročního období",
+        "description": "Nakonfigurujte každoročně se opakující časové období (např. topná sezóna od 15. října do 15. dubna).",
+        "data": {
+          "name": "Jméno",
+          "start_month": "Počáteční měsíc",
+          "start_day": "Start Day",
+          "end_month": "Konec měsíce",
+          "end_day": "Den konce",
+          "icon": "ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Vybraný počáteční den neexistuje v počátečním měsíci.",
+      "invalid_end_date": "Vybraný koncový den v koncovém měsíci neexistuje."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurovat roční období",
+        "description": "Upravte opakující se datum zahájení a ukončení nebo ikonu.",
+        "data": {
+          "start_month": "Počáteční měsíc",
+          "start_day": "Start Day",
+          "end_month": "Konec měsíce",
+          "end_day": "Den konce",
+          "icon": "ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Vybraný počáteční den neexistuje v počátečním měsíci.",
+      "invalid_end_date": "Vybraný koncový den v koncovém měsíci neexistuje."
+    }
+  }
+}

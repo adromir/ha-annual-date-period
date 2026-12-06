@@ -1,0 +1,49 @@
+{
+  "title": "연간 날짜 기간 도우미",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "연간 날짜 기간"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "연간 날짜 기간 도우미",
+        "description": "매년 반복되는 날짜 범위(예: 10월 15일부터 4월 15일까지의 난방 시즌)를 구성합니다.",
+        "data": {
+          "name": "이름",
+          "start_month": "시작월",
+          "start_day": "시작일",
+          "end_month": "종료 월",
+          "end_day": "종료일",
+          "icon": "아이콘"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "선택한 시작일이 시작월에 존재하지 않습니다.",
+      "invalid_end_date": "선택한 종료일이 종료월에 존재하지 않습니다."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "연간 날짜 기간 구성",
+        "description": "반복 시작 및 종료 날짜 또는 아이콘을 조정합니다.",
+        "data": {
+          "start_month": "시작월",
+          "start_day": "시작일",
+          "end_month": "종료 월",
+          "end_day": "종료일",
+          "icon": "아이콘"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "선택한 시작일이 시작월에 존재하지 않습니다.",
+      "invalid_end_date": "선택한 종료일이 종료월에 존재하지 않습니다."
+    }
+  }
+}

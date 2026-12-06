@@ -1,0 +1,49 @@
+{
+  "title": "Aðstoðarmaður árlegs dagsetningartímabils",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Árlegt Dagsetning Tímabil"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Aðstoðarmaður árlegs dagsetningartímabils",
+        "description": "Stilltu árlega endurtekið dagsetningarbil (t.d. hitunartímabil frá 15. október til 15. apríl).",
+        "data": {
+          "name": "Nafn",
+          "start_month": "Byrjunarmánuður",
+          "start_day": "Upphafsdagur",
+          "end_month": "Lokamánuður",
+          "end_day": "Lokadagur",
+          "icon": "Táknmynd"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valinn upphafsdagur er ekki til í upphafsmánuðinum.",
+      "invalid_end_date": "Valinn lokadagur er ekki til í lokamánuðinum."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Stilla árlegt dagsetningartímabil",
+        "description": "Stilltu endurteknar upphafs- og lokadagsetningar eða táknið.",
+        "data": {
+          "start_month": "Byrjunarmánuður",
+          "start_day": "Upphafsdagur",
+          "end_month": "Lokamánuður",
+          "end_day": "Lokadagur",
+          "icon": "Táknmynd"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valinn upphafsdagur er ekki til í upphafsmánuðinum.",
+      "invalid_end_date": "Valinn lokadagur er ekki til í lokamánuðinum."
+    }
+  }
+}

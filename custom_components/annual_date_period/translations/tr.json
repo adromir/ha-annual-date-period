@@ -1,0 +1,49 @@
+{
+  "title": "Yıllık Tarih Dönem Yardımcısı",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Yıllık Tarih Dönemi"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yıllık Tarih Dönem Yardımcısı",
+        "description": "Yıllık olarak yinelenen bir tarih aralığı yapılandırın (örneğin, ısıtma sezonu 15 Ekim'den 15 Nisan'a kadar).",
+        "data": {
+          "name": "İsim",
+          "start_month": "Ayı Başlat",
+          "start_day": "Başlangıç Günü",
+          "end_month": "Ay Sonu",
+          "end_day": "Bitiş Günü",
+          "icon": "Simge"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Seçilen başlangıç ​​günü başlangıç ​​ayında mevcut değil.",
+      "invalid_end_date": "Seçilen bitiş günü bitiş ayında mevcut değil."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yıllık Tarih Dönemini Yapılandır",
+        "description": "Yinelenen başlangıç ​​ve bitiş tarihlerini veya simgeyi ayarlayın.",
+        "data": {
+          "start_month": "Ayı Başlat",
+          "start_day": "Başlangıç Günü",
+          "end_month": "Ay Sonu",
+          "end_day": "Bitiş Günü",
+          "icon": "Simge"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Seçilen başlangıç ​​günü başlangıç ​​ayında mevcut değil.",
+      "invalid_end_date": "Seçilen bitiş günü bitiş ayında mevcut değil."
+    }
+  }
+}

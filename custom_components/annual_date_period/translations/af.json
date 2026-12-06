@@ -1,0 +1,49 @@
+{
+  "title": "Jaarlikse Datum Periode Helper",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Jaarlikse Datum Tydperk"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jaarlikse Datum Periode Helper",
+        "description": "Stel 'n jaarlikse herhalende datumreeks op (bv. verhittingseisoen van 15 Oktober tot 15 April).",
+        "data": {
+          "name": "Naam",
+          "start_month": "Begin maand",
+          "start_day": "Begin dag",
+          "end_month": "Einde maand",
+          "end_day": "Einddag",
+          "icon": "Ikoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Die gekose begindag bestaan ​​nie in die beginmaand nie.",
+      "invalid_end_date": "Die geselekteerde einddag bestaan ​​nie in die eindmaand nie."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Stel jaarlikse datumperiode op",
+        "description": "Pas die herhalende begin- en einddatums of ikoon aan.",
+        "data": {
+          "start_month": "Begin maand",
+          "start_day": "Begin dag",
+          "end_month": "Einde maand",
+          "end_day": "Einddag",
+          "icon": "Ikoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Die gekose begindag bestaan ​​nie in die beginmaand nie.",
+      "invalid_end_date": "Die geselekteerde einddag bestaan ​​nie in die eindmaand nie."
+    }
+  }
+}

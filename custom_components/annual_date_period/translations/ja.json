@@ -1,0 +1,49 @@
+{
+  "title": "年次日付期間ヘルパー",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "年間日付期間"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "年次日付期間ヘルパー",
+        "description": "毎年繰り返される日付範囲を設定します (例: 暖房シーズンは 10 月 15 日から 4 月 15 日まで)。",
+        "data": {
+          "name": "名前",
+          "start_month": "開始月",
+          "start_day": "開始日",
+          "end_month": "終了月",
+          "end_day": "終了日",
+          "icon": "アイコン"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "選択した開始日は開始月に存在しません。",
+      "invalid_end_date": "選択した終了日は終了月に存在しません。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "年次日付期間の構成",
+        "description": "定期的な開始日と終了日またはアイコンを調整します。",
+        "data": {
+          "start_month": "開始月",
+          "start_day": "開始日",
+          "end_month": "終了月",
+          "end_day": "終了日",
+          "icon": "アイコン"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "選択した開始日は開始月に存在しません。",
+      "invalid_end_date": "選択した終了日は終了月に存在しません。"
+    }
+  }
+}

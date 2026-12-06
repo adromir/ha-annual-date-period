@@ -1,0 +1,49 @@
+{
+  "title": "Ayudante del período de fecha anual",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Período de fecha anual"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ayudante del período de fecha anual",
+        "description": "Configure un rango de fechas que se repita anualmente (por ejemplo, temporada de calefacción del 15 de octubre al 15 de abril).",
+        "data": {
+          "name": "Nombre",
+          "start_month": "Mes de inicio",
+          "start_day": "Día de inicio",
+          "end_month": "Fin de mes",
+          "end_day": "Día final",
+          "icon": "Icono"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "El día de inicio seleccionado no existe en el mes de inicio.",
+      "invalid_end_date": "El día de finalización seleccionado no existe en el mes de finalización."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurar el período de fecha anual",
+        "description": "Ajuste las fechas o el ícono de inicio y finalización recurrentes.",
+        "data": {
+          "start_month": "Mes de inicio",
+          "start_day": "Día de inicio",
+          "end_month": "Fin de mes",
+          "end_day": "Día final",
+          "icon": "Icono"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "El día de inicio seleccionado no existe en el mes de inicio.",
+      "invalid_end_date": "El día de finalización seleccionado no existe en el mes de finalización."
+    }
+  }
+}

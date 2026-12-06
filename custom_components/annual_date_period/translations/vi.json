@@ -1,0 +1,49 @@
+{
+  "title": "Người trợ giúp khoảng thời gian ngày hàng năm",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Ngày hàng năm Khoảng thời gian"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Người trợ giúp khoảng thời gian ngày hàng năm",
+        "description": "Định cấu hình phạm vi ngày định kỳ hàng năm (ví dụ: mùa nóng từ ngày 15 tháng 10 đến ngày 15 tháng 4).",
+        "data": {
+          "name": "Tên",
+          "start_month": "Tháng bắt đầu",
+          "start_day": "Ngày bắt đầu",
+          "end_month": "Cuối Tháng",
+          "end_day": "Ngày kết thúc",
+          "icon": "Biểu tượng"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Ngày bắt đầu đã chọn không tồn tại trong tháng bắt đầu.",
+      "invalid_end_date": "Ngày kết thúc đã chọn không tồn tại trong tháng kết thúc."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Định cấu hình khoảng thời gian ngày hàng năm",
+        "description": "Điều chỉnh ngày hoặc biểu tượng bắt đầu và kết thúc định kỳ.",
+        "data": {
+          "start_month": "Tháng bắt đầu",
+          "start_day": "Ngày bắt đầu",
+          "end_month": "Cuối Tháng",
+          "end_day": "Ngày kết thúc",
+          "icon": "Biểu tượng"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Ngày bắt đầu đã chọn không tồn tại trong tháng bắt đầu.",
+      "invalid_end_date": "Ngày kết thúc đã chọn không tồn tại trong tháng kết thúc."
+    }
+  }
+}

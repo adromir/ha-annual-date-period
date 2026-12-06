@@ -1,0 +1,49 @@
+{
+  "title": "Pomočnik za letno datumsko obdobje",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Letno datumsko obdobje"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pomočnik za letno datumsko obdobje",
+        "description": "Konfigurirajte letno ponavljajoče se časovno obdobje (npr. ogrevalna sezona od 15. oktobra do 15. aprila).",
+        "data": {
+          "name": "Ime",
+          "start_month": "Začetni mesec",
+          "start_day": "Začetni dan",
+          "end_month": "Konec meseca",
+          "end_day": "Končni dan",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Izbrani začetni dan ne obstaja v začetnem mesecu.",
+      "invalid_end_date": "Izbrani končni dan ne obstaja v končnem mesecu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurirajte letno datumsko obdobje",
+        "description": "Prilagodite ponavljajoči se začetni in končni datum ali ikono.",
+        "data": {
+          "start_month": "Začetni mesec",
+          "start_day": "Začetni dan",
+          "end_month": "Konec meseca",
+          "end_day": "Končni dan",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Izbrani začetni dan ne obstaja v začetnem mesecu.",
+      "invalid_end_date": "Izbrani končni dan ne obstaja v končnem mesecu."
+    }
+  }
+}

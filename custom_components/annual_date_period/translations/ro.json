@@ -1,0 +1,49 @@
+{
+  "title": "Ajutor pentru perioada anuală",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Perioada anuală de date"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ajutor pentru perioada anuală",
+        "description": "Configurați un interval de date recurent anual (de exemplu, sezonul de încălzire de la 15 octombrie până la 15 aprilie).",
+        "data": {
+          "name": "Nume",
+          "start_month": "Începutul lunii",
+          "start_day": "Ziua de începere",
+          "end_month": "Sfârșitul lunii",
+          "end_day": "Ziua Sfârșitului",
+          "icon": "Pictogramă"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Ziua de început selectată nu există în luna de început.",
+      "invalid_end_date": "Ziua de încheiere selectată nu există în luna finală."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurați perioada anuală de date",
+        "description": "Ajustați datele recurente de început și de sfârșit sau pictograma.",
+        "data": {
+          "start_month": "Începutul lunii",
+          "start_day": "Ziua de începere",
+          "end_month": "Sfârșitul lunii",
+          "end_day": "Ziua Sfârșitului",
+          "icon": "Pictogramă"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Ziua de început selectată nu există în luna de început.",
+      "invalid_end_date": "Ziua de încheiere selectată nu există în luna finală."
+    }
+  }
+}

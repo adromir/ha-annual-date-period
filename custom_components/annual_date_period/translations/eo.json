@@ -1,0 +1,49 @@
+{
+  "title": "Jara Datperioda Helpanto",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Jara Datperiodo"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jara Datperioda Helpanto",
+        "description": "Agordu ĉiujare ripetiĝantan datintervalon (ekz. hejta sezono de la 15-a de oktobro ĝis la 15-a de aprilo).",
+        "data": {
+          "name": "Nomo",
+          "start_month": "Komenca Monato",
+          "start_day": "Komenca Tago",
+          "end_month": "Fina Monato",
+          "end_day": "Fina Tago",
+          "icon": "Ikono"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "La elektita komenca tago ne ekzistas en la komenca monato.",
+      "invalid_end_date": "La elektita fintago ne ekzistas en la finmonato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Agordi Jaran Datperiodon",
+        "description": "Alĝustigu la ripetiĝantajn komencajn kaj findatojn aŭ ikonon.",
+        "data": {
+          "start_month": "Komenca Monato",
+          "start_day": "Komenca Tago",
+          "end_month": "Fina Monato",
+          "end_day": "Fina Tago",
+          "icon": "Ikono"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "La elektita komenca tago ne ekzistas en la komenca monato.",
+      "invalid_end_date": "La elektita fintago ne ekzistas en la finmonato."
+    }
+  }
+}

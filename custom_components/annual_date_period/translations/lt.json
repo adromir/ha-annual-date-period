@@ -1,0 +1,49 @@
+{
+  "title": "Metinės datos laikotarpio pagalbininkas",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Metinis datos laikotarpis"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Metinės datos laikotarpio pagalbininkas",
+        "description": "Sukonfigūruokite kasmet pasikartojančią dienų seką (pvz., šildymo sezonas nuo spalio 15 d. iki balandžio 15 d.).",
+        "data": {
+          "name": "Vardas",
+          "start_month": "Pradžios mėnuo",
+          "start_day": "Pradžios diena",
+          "end_month": "Mėnesio pabaiga",
+          "end_day": "Pabaigos diena",
+          "icon": "Piktograma"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Pasirinkta pradžios diena pradžios mėnesį neegzistuoja.",
+      "invalid_end_date": "Pasirinkta pabaigos diena pabaigos mėnesį neegzistuoja."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigūruokite metinį datos laikotarpį",
+        "description": "Koreguokite pasikartojančias pradžios ir pabaigos datas arba piktogramą.",
+        "data": {
+          "start_month": "Pradžios mėnuo",
+          "start_day": "Pradžios diena",
+          "end_month": "Mėnesio pabaiga",
+          "end_day": "Pabaigos diena",
+          "icon": "Piktograma"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Pasirinkta pradžios diena pradžios mėnesį neegzistuoja.",
+      "invalid_end_date": "Pasirinkta pabaigos diena pabaigos mėnesį neegzistuoja."
+    }
+  }
+}

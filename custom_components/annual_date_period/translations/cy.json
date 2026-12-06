@@ -1,0 +1,49 @@
+{
+  "title": "Cynorthwyydd Cyfnod Dyddiad Blynyddol",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Cyfnod Dyddiad Blynyddol"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cynorthwyydd Cyfnod Dyddiad Blynyddol",
+        "description": "Ffurfweddu ystod dyddiadau cylchol blynyddol (e.e. tymor gwresogi o Hydref 15 i Ebrill 15).",
+        "data": {
+          "name": "Enw",
+          "start_month": "Mis Dechrau",
+          "start_day": "Diwrnod Dechrau",
+          "end_month": "Mis Diwedd",
+          "end_day": "Diwrnod Diwedd",
+          "icon": "Eicon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Nid yw'r diwrnod cychwyn a ddewiswyd yn bodoli yn y mis cychwyn.",
+      "invalid_end_date": "Nid yw'r diwrnod gorffen a ddewiswyd yn bodoli yn y mis diwedd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ffurfweddu Cyfnod Dyddiad Blynyddol",
+        "description": "Addaswch y dyddiadau cychwyn a gorffen cylchol neu'r eicon.",
+        "data": {
+          "start_month": "Mis Dechrau",
+          "start_day": "Diwrnod Dechrau",
+          "end_month": "Mis Diwedd",
+          "end_day": "Diwrnod Diwedd",
+          "icon": "Eicon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Nid yw'r diwrnod cychwyn a ddewiswyd yn bodoli yn y mis cychwyn.",
+      "invalid_end_date": "Nid yw'r diwrnod gorffen a ddewiswyd yn bodoli yn y mis diwedd."
+    }
+  }
+}

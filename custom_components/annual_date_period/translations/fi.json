@@ -1,0 +1,49 @@
+{
+  "title": "Vuosittainen päivämäärä jakson apulainen",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Vuotuinen päivämääräkausi"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vuosittainen päivämäärä jakson apulainen",
+        "description": "Määritä vuosittain toistuva ajanjakso (esim. lämmityskausi 15.10.–15.4.).",
+        "data": {
+          "name": "Nimi",
+          "start_month": "Aloita kuukausi",
+          "start_day": "Aloituspäivä",
+          "end_month": "Lopeta kuukausi",
+          "end_day": "Loppupäivä",
+          "icon": "Kuvake"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valittua aloituspäivää ei ole alkamiskuukaudessa.",
+      "invalid_end_date": "Valittua lopetuspäivää ei ole loppukuukaudessa."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Määritä vuotuinen päivämääräjakso",
+        "description": "Säädä toistuvia alkamis- ja lopetuspäiviä tai kuvaketta.",
+        "data": {
+          "start_month": "Aloita kuukausi",
+          "start_day": "Aloituspäivä",
+          "end_month": "Lopeta kuukausi",
+          "end_day": "Loppupäivä",
+          "icon": "Kuvake"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valittua aloituspäivää ei ole alkamiskuukaudessa.",
+      "invalid_end_date": "Valittua lopetuspäivää ei ole loppukuukaudessa."
+    }
+  }
+}

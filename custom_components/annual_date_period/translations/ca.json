@@ -1,0 +1,49 @@
+{
+  "title": "Data Anual Període Ajudant",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Període de data anual"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Data Anual Període Ajudant",
+        "description": "Configureu un interval de dates periòdic anualment (p. ex., temporada de calefacció del 15 d'octubre al 15 d'abril).",
+        "data": {
+          "name": "Nom",
+          "start_month": "Mes d'inici",
+          "start_day": "Dia d'inici",
+          "end_month": "Final de mes",
+          "end_day": "Dia final",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "El dia d'inici seleccionat no existeix al mes d'inici.",
+      "invalid_end_date": "El dia final seleccionat no existeix al mes final."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configura el període de data anual",
+        "description": "Ajusteu les dates d'inici i finalització recurrents o la icona.",
+        "data": {
+          "start_month": "Mes d'inici",
+          "start_day": "Dia d'inici",
+          "end_month": "Final de mes",
+          "end_day": "Dia final",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "El dia d'inici seleccionat no existeix al mes d'inici.",
+      "invalid_end_date": "El dia final seleccionat no existeix al mes final."
+    }
+  }
+}

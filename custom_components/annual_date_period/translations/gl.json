@@ -1,0 +1,49 @@
+{
+  "title": "Data Anual Período Auxiliar",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Período de data anual"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Data Anual Período Auxiliar",
+        "description": "Configura un intervalo de datas recorrente anualmente (por exemplo, a tempada de calefacción do 15 de outubro ao 15 de abril).",
+        "data": {
+          "name": "Nome",
+          "start_month": "Mes de inicio",
+          "start_day": "Día de inicio",
+          "end_month": "Fin de mes",
+          "end_day": "Día de fin",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "O día de inicio seleccionado non existe no mes de inicio.",
+      "invalid_end_date": "O día de finalización seleccionado non existe no mes de finalización."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurar o período de data anual",
+        "description": "Axuste as datas recorrentes de inicio e finalización ou a icona.",
+        "data": {
+          "start_month": "Mes de inicio",
+          "start_day": "Día de inicio",
+          "end_month": "Fin de mes",
+          "end_day": "Día de fin",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "O día de inicio seleccionado non existe no mes de inicio.",
+      "invalid_end_date": "O día de finalización seleccionado non existe no mes de finalización."
+    }
+  }
+}

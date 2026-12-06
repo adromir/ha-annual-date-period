@@ -1,0 +1,49 @@
+{
+  "title": "Pomocnik okresu rocznego",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Roczny okres daty"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pomocnik okresu rocznego",
+        "description": "Skonfiguruj powtarzający się co roku zakres dat (np. sezon grzewczy od 15 października do 15 kwietnia).",
+        "data": {
+          "name": "Imię",
+          "start_month": "Rozpocznij miesiąc",
+          "start_day": "Dzień rozpoczęcia",
+          "end_month": "Miesiąc zakończenia",
+          "end_day": "Dzień końcowy",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Wybrany dzień początkowy nie istnieje w miesiącu początkowym.",
+      "invalid_end_date": "Wybrany dzień końcowy nie istnieje w miesiącu końcowym."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Skonfiguruj roczny okres dat",
+        "description": "Dostosuj powtarzające się daty rozpoczęcia i zakończenia lub ikonę.",
+        "data": {
+          "start_month": "Rozpocznij miesiąc",
+          "start_day": "Dzień rozpoczęcia",
+          "end_month": "Miesiąc zakończenia",
+          "end_day": "Dzień końcowy",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Wybrany dzień początkowy nie istnieje w miesiącu początkowym.",
+      "invalid_end_date": "Wybrany dzień końcowy nie istnieje w miesiącu końcowym."
+    }
+  }
+}

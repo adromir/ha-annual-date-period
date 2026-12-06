@@ -1,0 +1,49 @@
+{
+  "title": "Jaarlijkse datumperiodehelper",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Jaarlijkse datumperiode"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jaarlijkse datumperiodehelper",
+        "description": "Configureer een jaarlijks terugkerend datumbereik (bijvoorbeeld het stookseizoen van 15 oktober tot 15 april).",
+        "data": {
+          "name": "Naam",
+          "start_month": "Beginmaand",
+          "start_day": "Start dag",
+          "end_month": "Einde maand",
+          "end_day": "Einde dag",
+          "icon": "Icoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De geselecteerde startdag bestaat niet in de startmaand.",
+      "invalid_end_date": "De geselecteerde einddag bestaat niet in de eindmaand."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configureer de jaarlijkse datumperiode",
+        "description": "Pas de terugkerende begin- en einddatum of het pictogram aan.",
+        "data": {
+          "start_month": "Beginmaand",
+          "start_day": "Start dag",
+          "end_month": "Einde maand",
+          "end_day": "Einde dag",
+          "icon": "Icoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De geselecteerde startdag bestaat niet in de startmaand.",
+      "invalid_end_date": "De geselecteerde einddag bestaat niet in de eindmaand."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Iga-aastane kuupäev perioodi abimees",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Iga-aastane Kuupäev Periood"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Iga-aastane kuupäev perioodi abimees",
+        "description": "Seadistage igal aastal korduv kuupäevavahemik (nt kütteperiood 15. oktoober kuni 15. aprill).",
+        "data": {
+          "name": "Nimi",
+          "start_month": "Alusta kuu",
+          "start_day": "Alguspäev",
+          "end_month": "Kuu lõpp",
+          "end_day": "Lõpupäev",
+          "icon": "Ikoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valitud alguspäeva alguskuul ei ole.",
+      "invalid_end_date": "Valitud lõppkuupäeva lõppkuul ei eksisteeri."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Iga-aastase kuupäeva perioodi seadistamine",
+        "description": "Reguleerige korduvat algus- ja lõppkuupäeva või ikooni.",
+        "data": {
+          "start_month": "Alusta kuu",
+          "start_day": "Alguspäev",
+          "end_month": "Kuu lõpp",
+          "end_day": "Lõpupäev",
+          "icon": "Ikoon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Valitud alguspäeva alguskuul ei ole.",
+      "invalid_end_date": "Valitud lõppkuupäeva lõppkuul ei eksisteeri."
+    }
+  }
+}

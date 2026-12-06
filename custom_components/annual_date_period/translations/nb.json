@@ -1,0 +1,49 @@
+{
+  "title": "Årlig datoperiodehjelper",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Årlig datoperiode"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Årlig datoperiodehjelper",
+        "description": "Konfigurer en årlig gjentakende datoperiode (f.eks. fyringssesong fra 15. oktober til 15. april).",
+        "data": {
+          "name": "Navn",
+          "start_month": "Start måned",
+          "start_day": "Startdag",
+          "end_month": "Sluttmåned",
+          "end_day": "Sluttdagen",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Den valgte startdagen eksisterer ikke i startmåneden.",
+      "invalid_end_date": "Den valgte sluttdagen eksisterer ikke i sluttmåneden."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurer årlig datoperiode",
+        "description": "Juster de tilbakevendende start- og sluttdatoene eller ikonet.",
+        "data": {
+          "start_month": "Start måned",
+          "start_day": "Startdag",
+          "end_month": "Sluttmåned",
+          "end_day": "Sluttdagen",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Den valgte startdagen eksisterer ikke i startmåneden.",
+      "invalid_end_date": "Den valgte sluttdagen eksisterer ikke i sluttmåneden."
+    }
+  }
+}

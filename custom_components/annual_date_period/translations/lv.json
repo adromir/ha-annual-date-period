@@ -1,0 +1,49 @@
+{
+  "title": "Gada datuma perioda palīgs",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Ikgadējais datums periods"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gada datuma perioda palīgs",
+        "description": "Konfigurējiet katru gadu periodisku datumu diapazonu (piemēram, apkures sezona no 15. oktobra līdz 15. aprīlim).",
+        "data": {
+          "name": "Vārds",
+          "start_month": "Sākuma mēnesis",
+          "start_day": "Sākuma diena",
+          "end_month": "Mēneša beigas",
+          "end_day": "Beigu diena",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Atlasītā sākuma diena sākuma mēnesī nepastāv.",
+      "invalid_end_date": "Atlasītā beigu diena beigu mēnesī nepastāv."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurējiet gada datuma periodu",
+        "description": "Pielāgojiet periodisko sākuma un beigu datumu vai ikonu.",
+        "data": {
+          "start_month": "Sākuma mēnesis",
+          "start_day": "Sākuma diena",
+          "end_month": "Mēneša beigas",
+          "end_day": "Beigu diena",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Atlasītā sākuma diena sākuma mēnesī nepastāv.",
+      "invalid_end_date": "Atlasītā beigu diena beigu mēnesī nepastāv."
+    }
+  }
+}

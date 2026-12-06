@@ -1,0 +1,49 @@
+{
+  "title": "Jores Datum Period Helfer",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Jährlech Datum Period"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jores Datum Period Helfer",
+        "description": "Konfiguréieren eng jäerlech widderhuelend Datumbereich (zB Heizsaison vum 15. Oktober bis den 15. Abrëll).",
+        "data": {
+          "name": "Numm",
+          "start_month": "Start Mount",
+          "start_day": "Start Dag",
+          "end_month": "Enn Mount",
+          "end_day": "Enn Dag",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De gewielten Startdag existéiert net am Start Mount.",
+      "invalid_end_date": "De gewielten Enndag existéiert net am Enn Mount."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configuréieren alljährlechen Datum Period",
+        "description": "Passt déi widderhuelend Start- an Enndatum oder Ikon un.",
+        "data": {
+          "start_month": "Start Mount",
+          "start_day": "Start Dag",
+          "end_month": "Enn Mount",
+          "end_day": "Enn Dag",
+          "icon": "Ikon"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "De gewielten Startdag existéiert net am Start Mount.",
+      "invalid_end_date": "De gewielten Enndag existéiert net am Enn Mount."
+    }
+  }
+}

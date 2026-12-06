@@ -1,0 +1,49 @@
+{
+  "title": "Éves dátum időszak segítő",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Éves dátum időszak"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Éves dátum időszak segítő",
+        "description": "Állítson be egy évente ismétlődő dátumtartományt (pl. fűtési szezon október 15-től április 15-ig).",
+        "data": {
+          "name": "Név",
+          "start_month": "Kezdő hónap",
+          "start_day": "Kezdő nap",
+          "end_month": "Hónap vége",
+          "end_day": "Végső nap",
+          "icon": "Ikonra"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "A kiválasztott kezdési nap nem létezik a kezdő hónapban.",
+      "invalid_end_date": "A kiválasztott befejező nap nem létezik a záró hónapban."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Éves dátum periódus konfigurálása",
+        "description": "Állítsa be az ismétlődő kezdési és befejezési dátumot vagy ikont.",
+        "data": {
+          "start_month": "Kezdő hónap",
+          "start_day": "Kezdő nap",
+          "end_month": "Hónap vége",
+          "end_day": "Végső nap",
+          "icon": "Ikonra"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "A kiválasztott kezdési nap nem létezik a kezdő hónapban.",
+      "invalid_end_date": "A kiválasztott befejező nap nem létezik a záró hónapban."
+    }
+  }
+}

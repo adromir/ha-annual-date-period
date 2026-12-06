@@ -1,0 +1,49 @@
+{
+  "title": "Assistente per il periodo di date annuale",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Periodo di date annuale"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Assistente per il periodo di date annuale",
+        "description": "Configura un intervallo di date ricorrente ogni anno (ad esempio, la stagione di riscaldamento dal 15 ottobre al 15 aprile).",
+        "data": {
+          "name": "Nome",
+          "start_month": "Inizio mese",
+          "start_day": "Giorno di inizio",
+          "end_month": "Fine mese",
+          "end_day": "Fine giornata",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Il giorno di inizio selezionato non esiste nel mese di inizio.",
+      "invalid_end_date": "Il giorno di fine selezionato non esiste nella fine del mese."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configura il periodo di date annuale",
+        "description": "Modifica le date o l'icona di inizio e fine ricorrenti.",
+        "data": {
+          "start_month": "Inizio mese",
+          "start_day": "Giorno di inizio",
+          "end_month": "Fine mese",
+          "end_day": "Fine giornata",
+          "icon": "Icona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Il giorno di inizio selezionato non esiste nel mese di inizio.",
+      "invalid_end_date": "Il giorno di fine selezionato non esiste nella fine del mese."
+    }
+  }
+}

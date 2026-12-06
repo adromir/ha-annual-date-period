@@ -1,0 +1,49 @@
+{
+  "title": "Assistant de période de date annuelle",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Période annuelle"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Assistant de période de date annuelle",
+        "description": "Configurez une plage de dates récurrente annuelle (par exemple, saison de chauffage du 15 octobre au 15 avril).",
+        "data": {
+          "name": "Nom",
+          "start_month": "Mois de début",
+          "start_day": "Jour de début",
+          "end_month": "Mois de fin",
+          "end_day": "Jour de fin",
+          "icon": "Icône"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Le jour de début sélectionné n'existe pas dans le mois de début.",
+      "invalid_end_date": "Le jour de fin sélectionné n'existe pas dans le mois de fin."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurer la période de date annuelle",
+        "description": "Ajustez les dates ou l’icône de début et de fin récurrentes.",
+        "data": {
+          "start_month": "Mois de début",
+          "start_day": "Jour de début",
+          "end_month": "Mois de fin",
+          "end_day": "Jour de fin",
+          "icon": "Icône"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Le jour de début sélectionné n'existe pas dans le mois de début.",
+      "invalid_end_date": "Le jour de fin sélectionné n'existe pas dans le mois de fin."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Pomocník na ročné obdobie",
+  "entity": {
+    "binary_sensor": {
+      "annual_date_period": {
+        "name": "Ročné dátumové obdobie"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pomocník na ročné obdobie",
+        "description": "Nakonfigurujte každoročne sa opakujúci rozsah dátumov (napr. vykurovacia sezóna od 15. októbra do 15. apríla).",
+        "data": {
+          "name": "Meno",
+          "start_month": "Začiatok mesiaca",
+          "start_day": "Deň začiatku",
+          "end_month": "Koniec mesiaca",
+          "end_day": "Koniec dňa",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Vybratý počiatočný deň neexistuje v počiatočnom mesiaci.",
+      "invalid_end_date": "Vybratý koncový deň neexistuje v koncovom mesiaci."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Konfigurovať ročné dátumové obdobie",
+        "description": "Upravte opakujúci sa dátum začiatku a ukončenia alebo ikonu.",
+        "data": {
+          "start_month": "Začiatok mesiaca",
+          "start_day": "Deň začiatku",
+          "end_month": "Koniec mesiaca",
+          "end_day": "Koniec dňa",
+          "icon": "Ikona"
+        }
+      }
+    },
+    "error": {
+      "invalid_start_date": "Vybratý počiatočný deň neexistuje v počiatočnom mesiaci.",
+      "invalid_end_date": "Vybratý koncový deň neexistuje v koncovom mesiaci."
+    }
+  }
+}
